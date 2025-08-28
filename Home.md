@@ -1,7 +1,10 @@
 # Welcome to the pi UPS Monitoring Scripts Wiki!
+<div align="center">
+<img width="400" height="399" alt="image" src="https://github.com/user-attachments/assets/2efd4e6b-fc58-4bab-a8fa-c32fe8452ff6" /></div>
 
-This wiki provides detailed documentation for the Raspberry Pi UPS Monitoring Scripts, which are essential for maintaining the stability and reliability of your projects. Here you'll find comprehensive setup guides, usage examples, and troubleshooting tips to help you get the most out of these scripts.
+### This wiki provides detailed documentation for the Raspberry Pi UPS Monitoring Scripts, which are essential for maintaining the stability and reliability of your projects. Here you'll find comprehensive setup guides, usage examples, and troubleshooting tips to help you get the most out of these scripts.
 
+x728v1.2/3 [geekworms] and hatc-c for pizero (waveshare) currently worked on -2025
 ---
 
 ### What's Inside:
