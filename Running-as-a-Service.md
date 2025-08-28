@@ -10,14 +10,14 @@
 <br></br>
 <br></br>
 
-### Here's an example cmd to Try setting the threshold warning to 40 : 
+### ♾️Here's an example cmd to Try setting the threshold warning to 40 : 
 
 
 `sudo ~/pi_ups_monitors/scripts/presto_x728_monitor.py --install_as_service --low-battery-threshold 40 `
 
 
 <br></br>
-### pi on x728 hardware 
+### pi on x728 hardware ⚡
 ### Here's an example cmd to Try setting the threshold warning to 40 + ntfy notifications send to phone (check how-to ntfy setup here) : 
 
 `sudo ~/pi_ups_monitors/scripts/presto_x728_monitor.py --install_as_service --enable-ntfy  --ntfy-topic x728_YOUR_AWESOME_TOPIC --low-battery-threshold 40 `
@@ -41,16 +41,16 @@ you can change this in future for your own warning messages eg pizero_hatc_OFFIC
 ***
 
 
-### Defaults?
+### Defaults? :🛸
 
 
-if you run it without anything set via flags/args the defaults will be as follows:
+if you run it without anything set via flags/args the defaults will be as follows for both scripts :
 
 `low-battery-threshold =  30`
 
 `critical_threshold    = 10`
 
-`NO notification enabled / topic set`
+`NO notification enabled / topic is set as x728_UPS_TEST` |or| `pizero_UPSc_TEST `
 
 `no install as service..`
 
@@ -59,13 +59,13 @@ if you run it without anything set via flags/args the defaults will be as follow
 
 ### The script checks the current battery voltage against both the `CRITICAL_THRESHOLD` and `LOW_THRESHOLD`.
 
-## **Low Threshold**: 
+## **Low Threshold**: 🔸🌡️
 This is a warning state. When the voltage drops below this threshold, the script sends an alert notification (via Ntfy) to inform the user that the power is getting low and they should take action. This gives you a heads-up before the situation becomes dire. The script will continue to run and monitor the voltage.
 
 
 ***
 
-## **Critical Threshold**: 
+## **Critical Threshold**: 🔻
 This is the final, non-negotiable state that triggers a graceful shutdown. The critical threshold is always set to a voltage lower than the low threshold. When the battery voltage hits this point, the script initiates a system shutdown to prevent sudden power loss and potential data corruption.
 
 ***
