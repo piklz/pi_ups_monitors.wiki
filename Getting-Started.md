@@ -5,19 +5,20 @@ This takes to your home dir /homes/USERNAME/
 - in your user home dir Enter & run:
 
 <pre><code>git clone https://github.com/piklz/pi_ups_monitors/</code></pre>
-- Enter the directory:
+- Enter the directory t osee the scripts:
 <pre><code>cd ~/pi_ups_monitors/scripts</code></pre>
 
-your dir should look like this : /home/USERNAME/pi_ups_monitors/
+your main git dir path should look like this : /home/USERNAME/pi_ups_monitors/
+but you dont need to be inside it to run the script as long as you use the tilde ~/ it will run from any location 
 
-- run the script for your hat youre using, to see its usage and tips with options run this cmd:
+- run the script for your hat you're using, to see its usage and tips with options run this cmd :
 <pre><code> ~/pi_ups_monitors/scripts/presto_x728_monitor.py --help</code></pre>
 
 
 
 -Test it live just run code without and args :
 <pre><code>~/pi_ups_monitors/scripts/presto_x728_monitor.py</code></pre>
-- to test your ntfy topicnotiffication tyr this :
+- to test your ntfy topic notification try cmd:
 <pre><code>~/pi_ups_monitors/scripts/presto_x728_monitor.py --enable-ntfy --test-ntfy --ntfy-topic x728_TEST</code></pre>
 
 
