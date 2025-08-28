@@ -1,5 +1,5 @@
 <br> </br>
-running :   cd ~/ 
+running :   <pre><code>cd ~/</code></pre> 
 This takes to your home dir /homes/USERNAME/
 
 - in your user home dir Enter & run:
