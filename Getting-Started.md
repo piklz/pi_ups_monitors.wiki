@@ -12,11 +12,13 @@ your main git dir path should look like this : /home/USERNAME/pi_ups_monitors/
 but you dont need to be inside it to run the script as long as you use the tilde ~/ it will run from any location 
 
 - run the script for your hat you're using, to see its usage and tips with options run this cmd :
-<pre><code> ~/pi_ups_monitors/scripts/presto_x728_monitor.py --help</code></pre>
+
+x728<pre><code> ~/pi_ups_monitors/scripts/presto_x728_monitor.py --help</code></pre>
+
+HAT-c<pre><code> ~/pi_ups_monitors/scripts/presto_hatc_monitor.py --help</code></pre>
 
 
-
--Test it live just run code without and args :
+- Test it live just run code without and args :
 <pre><code>~/pi_ups_monitors/scripts/presto_x728_monitor.py</code></pre>
 - to test your ntfy topic notification try cmd:
 <pre><code>~/pi_ups_monitors/scripts/presto_x728_monitor.py --enable-ntfy --test-ntfy --ntfy-topic x728_TEST</code></pre>
