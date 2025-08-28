@@ -17,12 +17,29 @@
 
 
 <br></br>
-
+### pi on x728 hardware 
 ### Here's an example cmd to Try setting the threshold warning to 40 + ntfy notifications send to phone (check how-to ntfy setup here) : 
 
 `sudo ~/pi_ups_monitors/scripts/presto_x728_monitor.py --install_as_service --enable-ntfy  --ntfy-topic x728_YOUR_AWESOME_TOPIC --low-battery-threshold 40 `
 
+you can change the options and resubmit as again via `--install_as_service` with the rest of flags to update the running service .
+
 ***
+
+Now lets say your running the 
+### pizero HAT-C hardware 
+- lets install it as service to run continuously
+
+Usually if you're running it continuously and you have a mobile ,you'll prob want notifications as well?!  so lets add the `--enable-ntfy` option too the command 👍 
+
+`~/pi_ups_monitors/scripts/presto_hatc_monitor.py --install_as_service --enable-ntfy` 
+
+this will now send you a notification thresholds are hit or if usb cable unplugged/plugged-in on default test topic `pizero_UPSc_TEST`
+
+you can change this in future for your own warning messages eg pizero_hatc_OFFICE or pizero_hatc_GARDEN and subsequently add your new topics to your ntfy mobile app and subscribe to them 
+
+***
+
 
 ### Defaults?
 
