@@ -34,7 +34,7 @@ Usually if you're running it continuously and you have a mobile ,you'll prob wan
 
 `~/pi_ups_monitors/scripts/presto_hatc_monitor.py --install_as_service --enable-ntfy` 
 
-this will now send you a notification thresholds are hit or if usb cable unplugged/plugged-in on default test topic `pizero_UPSc_TEST`
+this will now send you a notification thresholds are hit or if usb cable unplugged/plugged-in on default test topic `pi_ups_monitor`
 
 you can change this in future for your own warning messages eg pizero_hatc_OFFICE or pizero_hatc_GARDEN and subsequently add your new topics to your ntfy mobile app and subscribe to them 
 
@@ -50,7 +50,7 @@ if you run it without anything set via flags/args the defaults will be as follow
 
 `critical_threshold    = 10`
 
-`NO notification enabled / topic is set as x728_UPS_TEST` |or| `pizero_UPSc_TEST `
+`NO notification enabled / topic is set as x728_UPS_TEST` |or| `pi_ups_monitor`
 
 `no install as service..`
 
